@@ -1,0 +1,9 @@
+<label>              <address>            <contents>           <assembly>          
+                     0000                 9201                                     
+                     0001                 1241                 ADD R1, R1, R1      
+                     0002                 9403                                     
+                     0003                 164A                 MUL R3, R1, R2      
+                     0004                 F0FF                                     
+HALT                 80FF                 0000                                     
+                     8200                 9E00                                     
+                     8201                 8000                                     
